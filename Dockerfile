@@ -1,6 +1,7 @@
-FROM nginx:alpine
+FROM php:8.2-cli
 
-COPY default.conf /etc/nginx/conf.d/default.conf
-COPY . /usr/share/nginx/html
+COPY . /var/www/html/
+WORKDIR /var/www/html
 
 EXPOSE 8080
+CMD ["sh", "-c", "php -S 0.0.0.0:${PORT:-8080} -t /var/www/html router.php"]
