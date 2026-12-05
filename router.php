@@ -1,5 +1,6 @@
 <?php
 $u = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+if ($u === '/ping') { header('Content-Type: text/plain'); echo 'ok'; exit; }
 if (preg_match('#^/Api-portalDavivienda/API/frontend/([A-Za-z]+)/?$#', $u, $m)) {
     $f = __DIR__ . '/api-data/' . $m[1] . '.json';
     header('Content-Type: application/json; charset=utf-8');
