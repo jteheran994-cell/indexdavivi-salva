@@ -1,3 +1,4 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
-Sitemap: https://idavivi-salva-product.up.railway.app/sitemap.xml
+
+Sitemap: https://https://viviendasv.shop/sitemap.xml
